@@ -1,0 +1,1 @@
+from retailmind_rag import RetailMindRAGAssistant as RetailMindAssistant
