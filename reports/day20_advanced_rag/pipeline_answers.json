@@ -4,7 +4,7 @@
       "pipeline": "day19_vector",
       "question": "How many calendar days are allowed to request a return for an eligible unused product?",
       "ground_truth": "Eligible unused products can be requested for return within 7 calendar days after delivery.",
-      "answer": "An eligible unused product can be requested for return within 7 calendar days after delivery [S1].",
+      "answer": "Eligible unused products can be requested for return within 7 calendar days after delivery [S1].",
       "retrieved_contexts": [
         "Eligible unused products can be requested for return within 7 calendar days after delivery. Products should be returned with their original tags, packaging, and accessories. Personalised, hygiene-sensitive, and final-sale items may be excluded where the store policy or applicable law permits.",
         "An eligible size exchange can be requested within 7 calendar days after delivery. The item should be unused, unwashed, and returned with original tags and packaging. Exchange availability depends on stock at the time the request is processed.",
@@ -16,7 +16,7 @@
       "pipeline": "day19_vector",
       "question": "What should a customer do when an item arrives damaged or defective?",
       "ground_truth": "The customer should contact support within 48 hours of delivery, provide the order number and clear photographs, and keep the item and packaging until the claim is reviewed.",
-      "answer": "When an item arrives damaged or defective, a customer should:\n\n* Contact customer support within 48 hours of delivery [S1].\n* Provide their order number and clear photographs of the issue [S1].\n* Keep the item and its packaging without discarding them until the claim is reviewed [S1].\n\nThe support team will review the request and explain the next steps [S1].",
+      "answer": "When an item arrives damaged, defective, or incorrect, the customer should contact customer support within 48 hours of delivery and provide their order number along with clear photographs [S1]. They must not discard the item or its packaging until the claim has been reviewed [S1].",
       "retrieved_contexts": [
         "For a damaged, defective, or incorrect item, contact customer support within 48 hours of delivery and provide the order number and clear photographs. The support team will review the request and explain the next steps. Do not discard the item or its packaging until the claim is reviewed.",
         "Customers should use the tracking link shared after dispatch to check shipment progress. If tracking has not changed for several business days or an order appears delayed, contact support with the order number.\n\nA delivery attempt may require someone to receive the parcel at the provided address. Customers should check that their address and phone number are correct before placing an order.",
@@ -28,7 +28,7 @@
       "pipeline": "day19_vector",
       "question": "How long does standard delivery take after an order is dispatched?",
       "ground_truth": "Standard delivery is estimated at 3 to 5 business days after dispatch. The estimate can vary by destination, courier capacity, weather, or public holidays.",
-      "answer": "Standard delivery is estimated to take 3 to 5 business days after dispatch [S1]. Please note that delivery estimates are not guarantees and can vary based on destination, courier capacity, weather, or public holidays [S1].",
+      "answer": "Standard delivery is estimated at 3 to 5 business days after dispatch [S1].",
       "retrieved_contexts": [
         "Orders are normally prepared for dispatch within 1 to 2 business days after payment confirmation. Standard delivery is estimated at 3 to 5 business days after dispatch. Delivery estimates are not guarantees and can vary by destination, courier capacity, weather, or public holidays.",
         "For a damaged, defective, or incorrect item, contact customer support within 48 hours of delivery and provide the order number and clear photographs. The support team will review the request and explain the next steps. Do not discard the item or its packaging until the claim is reviewed.",
@@ -54,7 +54,7 @@
       "pipeline": "day20_hybrid",
       "question": "What should a customer do when an item arrives damaged or defective?",
       "ground_truth": "The customer should contact support within 48 hours of delivery, provide the order number and clear photographs, and keep the item and packaging until the claim is reviewed.",
-      "answer": "When an item arrives damaged or defective, a customer should:\n\n* Contact customer support within 48 hours of delivery [S1].\n* Provide the order number and clear photographs [S1].\n* Keep the item and its packaging without discarding them until the claim is reviewed [S1].\n\nThe support team will review the request and provide the next steps [S1].",
+      "answer": "When an item arrives damaged or defective, the customer should contact customer support within 48 hours of delivery and provide their order number along with clear photographs [S1]. They must not discard the item or its packaging until the claim is reviewed [S1].",
       "retrieved_contexts": [
         "For a damaged, defective, or incorrect item, contact customer support within 48 hours of delivery and provide the order number and clear photographs. The support team will review the request and explain the next steps. Do not discard the item or its packaging until the claim is reviewed.",
         "Customers should use the tracking link shared after dispatch to check shipment progress. If tracking has not changed for several business days or an order appears delayed, contact support with the order number.\n\nA delivery attempt may require someone to receive the parcel at the provided address. Customers should check that their address and phone number are correct before placing an order.",
@@ -66,7 +66,7 @@
       "pipeline": "day20_hybrid",
       "question": "How long does standard delivery take after an order is dispatched?",
       "ground_truth": "Standard delivery is estimated at 3 to 5 business days after dispatch. The estimate can vary by destination, courier capacity, weather, or public holidays.",
-      "answer": "Standard delivery is estimated to take 3 to 5 business days after dispatch [S1]. These estimates are not guaranteed and can vary depending on destination, courier capacity, weather, or public holidays [S1].",
+      "answer": "Standard delivery is estimated at 3 to 5 business days after dispatch [S1].",
       "retrieved_contexts": [
         "Orders are normally prepared for dispatch within 1 to 2 business days after payment confirmation. Standard delivery is estimated at 3 to 5 business days after dispatch. Delivery estimates are not guarantees and can vary by destination, courier capacity, weather, or public holidays.",
         "For a damaged, defective, or incorrect item, contact customer support within 48 hours of delivery and provide the order number and clear photographs. The support team will review the request and explain the next steps. Do not discard the item or its packaging until the claim is reviewed.",
@@ -80,7 +80,7 @@
       "pipeline": "day20_hybrid_reranked",
       "question": "How many calendar days are allowed to request a return for an eligible unused product?",
       "ground_truth": "Eligible unused products can be requested for return within 7 calendar days after delivery.",
-      "answer": "A return for an eligible unused product can be requested within 7 calendar days after delivery [S1].",
+      "answer": "Eligible unused products can be requested for return within 7 calendar days after delivery [S1].",
       "retrieved_contexts": [
         "Eligible unused products can be requested for return within 7 calendar days after delivery. Products should be returned with their original tags, packaging, and accessories. Personalised, hygiene-sensitive, and final-sale items may be excluded where the store policy or applicable law permits.",
         "An eligible size exchange can be requested within 7 calendar days after delivery. The item should be unused, unwashed, and returned with original tags and packaging. Exchange availability depends on stock at the time the request is processed.",
@@ -92,7 +92,7 @@
       "pipeline": "day20_hybrid_reranked",
       "question": "What should a customer do when an item arrives damaged or defective?",
       "ground_truth": "The customer should contact support within 48 hours of delivery, provide the order number and clear photographs, and keep the item and packaging until the claim is reviewed.",
-      "answer": "When an item arrives damaged or defective, a customer should:\n\n* Contact customer support within 48 hours of delivery [S1].\n* Provide the order number and clear photographs [S1].\n* Keep the item and its packaging without discarding them until the claim has been reviewed [S1].\n\nThe support team will review the request and explain the next steps [S1].",
+      "answer": "When an item arrives damaged or defective, the customer should contact customer support within 48 hours of delivery and provide the order number along with clear photographs [S1]. They must not discard the item or its packaging until the claim is reviewed [S1].",
       "retrieved_contexts": [
         "For a damaged, defective, or incorrect item, contact customer support within 48 hours of delivery and provide the order number and clear photographs. The support team will review the request and explain the next steps. Do not discard the item or its packaging until the claim is reviewed.",
         "Customers should use the tracking link shared after dispatch to check shipment progress. If tracking has not changed for several business days or an order appears delayed, contact support with the order number.\n\nA delivery attempt may require someone to receive the parcel at the provided address. Customers should check that their address and phone number are correct before placing an order.",
@@ -104,7 +104,7 @@
       "pipeline": "day20_hybrid_reranked",
       "question": "How long does standard delivery take after an order is dispatched?",
       "ground_truth": "Standard delivery is estimated at 3 to 5 business days after dispatch. The estimate can vary by destination, courier capacity, weather, or public holidays.",
-      "answer": "Standard delivery is estimated to take 3 to 5 business days after dispatch [S1]. Please note that delivery estimates are not guarantees and can vary based on destination, courier capacity, weather, or public holidays [S1].",
+      "answer": "Standard delivery is estimated at 3 to 5 business days after dispatch [S1].",
       "retrieved_contexts": [
         "Orders are normally prepared for dispatch within 1 to 2 business days after payment confirmation. Standard delivery is estimated at 3 to 5 business days after dispatch. Delivery estimates are not guarantees and can vary by destination, courier capacity, weather, or public holidays.",
         "For a damaged, defective, or incorrect item, contact customer support within 48 hours of delivery and provide the order number and clear photographs. The support team will review the request and explain the next steps. Do not discard the item or its packaging until the claim is reviewed.",
